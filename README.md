@@ -11,6 +11,7 @@ Next.js (App Router), TypeScript y Tailwind CSS. Idioma de la interfaz y comenta
 - Formulario: copiar `.env.example` a `.env.local` (usa Resend)
 
 ## Pendiente
-- Páginas Servicios, Asistencia remota, Quiénes somos y Contacto
+- Páginas Servicios y Quiénes somos
+- Confirmar la herramienta de asistencia remota y sus enlaces (`src/lib/site.ts`)
 - Reemplazar todo lo que está entre [corchetes]
 - Protección contra envíos masivos del formulario antes de publicar

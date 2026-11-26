@@ -16,4 +16,14 @@ export const navegacion = [
   { href: "/contacto/", texto: "Contacto" },
 ];
 
+// Herramienta de ejemplo: confirmar cuál se usa y revisar los enlaces.
+export const asistenciaRemota = {
+  herramienta: "AnyDesk",
+  descargas: [
+    { sistema: "Windows", url: "https://anydesk.com/es/downloads/windows" },
+    { sistema: "Mac", url: "https://anydesk.com/es/downloads/mac-os" },
+    { sistema: "Linux", url: "https://anydesk.com/es/downloads/linux" },
+  ],
+};
+
 export const rutaSolicitud = "/servicios/soporte-ti/#solicitud";

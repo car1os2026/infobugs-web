@@ -31,6 +31,7 @@ export function ContactForm() {
           <option>Asesoría gratuita</option>
           <option>Mantenimiento preventivo</option>
           <option>Redes y conectividad</option>
+          <option>Otra consulta</option>
         </select>
       </label>
       <label className="font-semibold md:col-span-2">
