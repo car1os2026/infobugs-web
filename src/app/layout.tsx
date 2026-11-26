@@ -10,7 +10,9 @@ const instrument = Instrument_Sans({ variable: "--font-instrument", subsets: ["l
 export const metadata: Metadata = {
   metadataBase: new URL("https://infobugs.cl"),
   title: { default: "Infobugs | Soporte TI y redes para PYMEs", template: "%s | Infobugs" },
-  description: "Soporte TI, redes y conectividad para PYMEs, explicado en simple.",
+  description: "Soporte TI, redes y conectividad para PYMEs en Curicó, explicado en simple.",
+  // La versión de prueba en GitHub Pages no debe aparecer en buscadores.
+  robots: process.env.PAGES_BASE_PATH ? { index: false } : undefined,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

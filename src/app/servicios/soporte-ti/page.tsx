@@ -4,7 +4,6 @@ import { Hero } from "@/components/Hero";
 import { ProcessSteps } from "@/components/ProcessSteps";
 import { Seccion } from "@/components/Seccion";
 import { ServiceCard } from "@/components/ServiceCard";
-import { TrustSection } from "@/components/TrustSection";
 
 export const metadata: Metadata = {
   title: "Soporte TI para PYMEs",
@@ -20,8 +19,7 @@ const servicios = [
 
 const preguntas = [
   { p: "¿Atienden en remoto o en terreno?", r: "Partimos en remoto cuando se puede. Si hace falta, coordinamos una visita." },
-  { p: "¿Cuánto cuesta?", r: "[Explicar la modalidad: por evento, bolsa de horas o plan mensual]" },
-  { p: "¿En qué zonas atienden?", r: "[Comunas o regiones con atención en terreno]" },
+  { p: "¿Dónde están?", r: "En Curicó, Chile. Escríbenos y vemos cómo atenderte según dónde estés." },
 ];
 
 export default function SoporteTI() {
@@ -42,7 +40,6 @@ export default function SoporteTI() {
       <Seccion titulo="Cómo funciona" blanca>
         <ProcessSteps />
       </Seccion>
-      <TrustSection />
       <Seccion titulo="Preguntas frecuentes">
         <div className="max-w-3xl space-y-3">
           {preguntas.map(({ p, r }) => (

@@ -9,11 +9,10 @@ export const metadata: Metadata = {
 };
 
 const datos = [
-  { titulo: "Teléfono", valor: site.telefono },
-  { titulo: "WhatsApp", valor: site.whatsapp },
-  { titulo: "Correo", valor: site.correo },
+  { titulo: "Teléfono", valor: site.telefono, href: `tel:${site.telefonoEnlace}` },
+  { titulo: "Correo", valor: site.correo, href: `mailto:${site.correo}` },
   { titulo: "Horario", valor: site.horario },
-  { titulo: "Dónde atendemos", valor: site.ubicacion },
+  { titulo: "Dónde estamos", valor: site.ubicacion },
 ];
 
 export default function Contacto() {
@@ -27,7 +26,9 @@ export default function Contacto() {
           {datos.map((d) => (
             <div key={d.titulo}>
               <dt className="font-semibold text-lima">{d.titulo}</dt>
-              <dd className="break-words">{d.valor}</dd>
+              <dd className="break-words">
+                {d.href ? <a href={d.href} className="underline underline-offset-4">{d.valor}</a> : d.valor}
+              </dd>
             </div>
           ))}
         </dl>

@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import { Boton } from "@/components/Boton";
 import { Seccion } from "@/components/Seccion";
-import { asistenciaRemota, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Asistencia remota",
-  description: "Descarga la herramienta de asistencia remota para Windows, Mac o Linux.",
+  description: "Asistencia remota para equipos Windows, Linux y Mac.",
   alternates: { canonical: "/asistencia-remota/" },
 };
 
-const { herramienta, descargas } = asistenciaRemota;
+// Solo presentación: la herramienta de conexión se integrará en otra etapa.
+const sistemas = ["Windows", "Linux", "Mac"];
 
 const pasos = [
-  "Contáctanos primero y acordamos la atención.",
-  `Descarga y abre ${herramienta} en el computador con el problema.`,
-  "Dicta a nuestro técnico el número que aparece en pantalla.",
-  "Acepta la conexión. Puedes ver lo que se hace y cortarla cuando quieras.",
+  "Contáctanos y acordamos la atención.",
+  "Preparamos juntos la conexión en el computador con el problema.",
+  "Autorizas el acceso. Puedes ver lo que se hace y cortarlo cuando quieras.",
 ];
 
 export default function AsistenciaRemota() {
@@ -25,23 +25,24 @@ export default function AsistenciaRemota() {
         <div className="mx-auto flex max-w-6xl flex-col items-start gap-5 px-5 py-16">
           <h1 className="text-4xl font-bold md:text-5xl">Asistencia remota</h1>
           <p className="max-w-xl text-lg text-claro">Nos conectamos a tu equipo para ayudarte sin esperar una visita.</p>
-          <Boton href="/contacto/">Contáctanos antes de conectarte</Boton>
+          <Boton href="/contacto/">Pide asistencia</Boton>
         </div>
       </section>
-      <Seccion titulo="Descarga según tu equipo">
+      <Seccion titulo="Para tu equipo" bajada="La descarga desde esta página estará disponible pronto.">
         <ul className="grid gap-4 md:grid-cols-3">
-          {descargas.map((d) => (
-            <li key={d.sistema} className="rounded-2xl border border-borde bg-white p-6">
-              <h3 className="text-xl font-bold">{d.sistema}</h3>
-              <a href={d.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-12 items-center rounded-full bg-tinta px-6 font-semibold text-white hover:bg-pino">
-                Descargar {herramienta}
-                <span className="sr-only"> para {d.sistema} (se abre en otra pestaña)</span>
-              </a>
+          {sistemas.map((sistema) => (
+            <li key={sistema} className="flex flex-col items-center gap-3 rounded-2xl border border-borde bg-white p-8 text-center">
+              <svg aria-hidden="true" viewBox="0 0 64 48" className="w-24 fill-none stroke-pino" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                <rect x="8" y="4" width="48" height="32" rx="4" />
+                <path d="M2 44h60M24 20l6 6 12-12" />
+              </svg>
+              <h3 className="text-xl font-bold">{sistema}</h3>
+              <p className="rounded-full bg-niebla px-4 py-1 font-semibold text-grafito">Próximamente</p>
             </li>
           ))}
         </ul>
       </Seccion>
-      <Seccion titulo="Cómo conectarte" blanca>
+      <Seccion titulo="Cómo funcionará la atención" blanca>
         <ol className="max-w-2xl list-decimal space-y-3 pl-6 text-lg marker:font-bold marker:text-pino">
           {pasos.map((paso) => <li key={paso}>{paso}</li>)}
         </ol>
@@ -50,7 +51,7 @@ export default function AsistenciaRemota() {
         <div className="mx-auto max-w-6xl px-5 py-10">
           <h2 className="text-2xl font-bold">Cuida tu seguridad</h2>
           <p className="mt-2 max-w-2xl">
-            Entrega el número de conexión solo a un técnico de {site.nombre} con quien tú hayas coordinado la atención.
+            Autoriza el acceso solo a {site.nombre} y cuando tú hayas coordinado la atención.
             Nunca compartas contraseñas ni claves del banco. Si te llaman sin que lo hayas pedido, corta.
           </p>
         </div>

@@ -10,9 +10,8 @@ export function SiteFooter() {
           <p className="mt-2">Soporte TI y redes para PYMEs.</p>
         </div>
         <address className="not-italic">
-          <p>{site.telefono}</p>
-          <p>{site.whatsapp}</p>
-          <p>{site.correo}</p>
+          <p><a href={`tel:${site.telefonoEnlace}`} className="inline-flex min-h-11 items-center hover:text-lima">{site.telefono}</a></p>
+          <p><a href={`mailto:${site.correo}`} className="inline-flex min-h-11 items-center hover:text-lima">{site.correo}</a></p>
           <p>{site.horario}</p>
           <p>{site.ubicacion}</p>
         </address>

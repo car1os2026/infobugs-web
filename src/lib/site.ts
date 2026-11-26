@@ -1,11 +1,11 @@
-// Datos del negocio. Lo que está entre [corchetes] falta por confirmar.
+// Datos del negocio.
 export const site = {
   nombre: "Infobugs",
-  telefono: "[Teléfono]",
-  whatsapp: "[WhatsApp]",
-  correo: "[Correo de contacto]",
-  horario: "[Horario de atención]",
-  ubicacion: "[Comuna / ciudad]",
+  telefono: "+56 9 2000 5920",
+  telefonoEnlace: "+56920005920",
+  correo: "infobugsadm@gmail.com",
+  horario: "9:30 a 13:30 y 14:30 a 17:30 hrs",
+  ubicacion: "Curicó, Chile",
 };
 
 export const navegacion = [
@@ -15,15 +15,5 @@ export const navegacion = [
   { href: "/quienes-somos/", texto: "Quiénes somos" },
   { href: "/contacto/", texto: "Contacto" },
 ];
-
-// Herramienta de ejemplo: confirmar cuál se usa y revisar los enlaces.
-export const asistenciaRemota = {
-  herramienta: "AnyDesk",
-  descargas: [
-    { sistema: "Windows", url: "https://anydesk.com/es/downloads/windows" },
-    { sistema: "Mac", url: "https://anydesk.com/es/downloads/mac-os" },
-    { sistema: "Linux", url: "https://anydesk.com/es/downloads/linux" },
-  ],
-};
 
 export const rutaSolicitud = "/servicios/soporte-ti/#solicitud";

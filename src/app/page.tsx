@@ -3,7 +3,6 @@ import { Hero } from "@/components/Hero";
 import { ProcessSteps } from "@/components/ProcessSteps";
 import { Seccion } from "@/components/Seccion";
 import { ServiceCard } from "@/components/ServiceCard";
-import { TrustSection } from "@/components/TrustSection";
 import { rutaSolicitud } from "@/lib/site";
 
 export default function Inicio() {
@@ -34,7 +33,6 @@ export default function Inicio() {
       <Seccion titulo="Cómo trabajamos" blanca>
         <ProcessSteps />
       </Seccion>
-      <TrustSection />
       <CtaBanner />
     </>
   );
